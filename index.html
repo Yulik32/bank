@@ -1,0 +1,882 @@
+<!-- Филатова Юля, ИСП-422р -->
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вектор банк</title>
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение фавикона -->
+    <link rel="icon" href="images/header/icon.png">
+</head>
+
+<body>
+    <div class="btn-up btn-up_hide"></div>
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <img src="images/header/logo.png" alt="Вектор банк">
+            </div>
+            <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
+        </div>
+        <ul class="mobile-nav-menu">
+            <li><a href="#" class="nav-link active">Главная</a></li>
+            <li><a href="" class="nav-link">Продукты</a></li>
+            <li><a href="#" class="nav-link">Тарифы</a></li>
+            <li><a href="#" class="nav-link">Карты</a></li>
+            <li><a href="#" class="nav-link">Кредиты</a></li>
+            <li><a href="#" class="nav-link">Вклады</a></li>
+            <li><a href="#" class="nav-link">О банке</a></li>
+            <li><a href="#" class="nav-link">Поддержка</a></li>
+            <li><a href="#" class="nav-link">Контакты</a></li>
+        </ul>
+    </div>
+
+    <!-- Шапка -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <img src="images/header/logo.png" alt="Вектор банк">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active">Главная</a></li>
+                <li><a href="#ysl" class="nav-link">Продукты</a></li>
+                <li><a href="#tar" class="nav-link">Тарифы</a></li>
+                <li><a href="#card" class="nav-link">Карты</a></li>
+                <li><a href="#kred" class="nav-link">Кредиты</a></li>
+                <li><a href="#vklad" class="nav-link">Вклады</a></li>
+                <li><a href="#about" class="nav-link">О банке</a></li>
+                <li><a href="#pod" class="nav-link">Поддержка</a></li>
+                <li><a href="#kont" class="nav-link">Контакты</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <div class="log">
+                <a href="auth.html"><img src="images/header/log.png" alt="Личный кабинет"></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="left_header"><img src="images/header/left.png" alt=""></div>
+        <div class="right_header"><img src="images/header/right.png" alt=""></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-title">Вектор банк - банк для <br>современной жизни</div>
+                <p class="hero-subtitle">Открывайте счета онлайн, получайте карты с кэшбэком и управляйте <br>финансами
+                    в одном приложении</p>
+                <div class="hero-actions">
+                    <button class="one" id="openAccount" onclick="location.href='auth.html'">Открыть счёт →</button>
+                    <button class="two" id="orderCard" onclick="location.href='#card'">Заказать карту</button>
+                </div>
+            </div>
+        </div>
+        <div class="foto_card">
+            <img src="images/header/card.png" alt="">
+        </div>
+    </section>
+
+    <main>
+        <div class="circle_ysl"><img src="images/main/yslydi/circle.png" alt=""></div>
+
+        <div class="zag" id="ysl">Услуги</div>
+        <div class="pod_zag">Полный спектр банковских услуг для вашего комфорта</div>
+
+        <!-- Блок картчек с услугами -->
+        <div class="cards">
+
+            <!-- Дебетовые карты -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/1.png" alt=""></div>
+                <div class="name_ysl">Дебетовые карты</div>
+                <div class="opis_ysl">Бесплатное обслуживание, кэшбэк до 30%, процент на остаток</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Кэшбэк до 30%</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 15% на остаток</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Бесплатное обслуживание</div>
+                </div>
+                <button class="ysl" onclick="location.href='#card'">Подробнее</button>
+            </div>
+
+            <!-- Кредиты -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/2.png" alt=""></div>
+                <div class="name_ysl">Кредиты</div>
+                <div class="opis_ysl">Наличные и онлайн, низкие ставки от 4.9%, решение за 2 минуты</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Ставка от 4.9%</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 5 млн рублей</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Решение за 2 минуты</div>
+                </div>
+                <button class="ysl" onclick="location.href='#kred'">Подробнее</button>
+            </div>
+
+            <!-- Вклады -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/3.png" alt=""></div>
+                <div class="name_ysl">Вклады</div>
+                <div class="opis_ysl">Высокие проценты до 20%, гибкие условия, страхование АСВ</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 20% годовых</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Страхование АСВ</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Пополнение и снятие</div>
+                </div>
+                <button class="ysl" onclick="location.href='#vklad'">Подробнее</button>
+            </div>
+        </div>
+
+        <!-- Второй блок картчек с услугами -->
+        <div class="cards">
+
+            <!-- Инвестиции -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/4.png" alt=""></div>
+                <div class="name_ysl">Инвестиции</div>
+                <div class="opis_ysl">Акции, облигации, фонды. Торгуйте на бирже прямо из приложения</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Без комиссий</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Обучающие материалы</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Готовые стратегии</div>
+                </div>
+                <button class="ysl">Подробнее</button>
+            </div>
+
+            <!-- Страхование -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/5.png" alt=""></div>
+                <div class="name_ysl">Страхование</div>
+                <div class="opis_ysl">Защита жизни, здоровья, имущества. Оформление онлайн за 5 минут</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Онлайн оформление</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Выплаты до 10 млн</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Круглосуточная поддержка</div>
+                </div>
+                <button class="ysl">Подробнее</button>
+            </div>
+
+            <!-- Страхование -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/yslydi/6.png" alt=""></div>
+                <div class="name_ysl">Ипотека</div>
+                <div class="opis_ysl">Ставка от 5%, срок до 30 лет, онлайн-одобрение за 1 день</div>
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Ставка от 5%</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Срок до 30 лет</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Одобрение за 1 день</div>
+                </div>
+                <button class="ysl">Подробнее</button>
+            </div>
+        </div>
+
+        <div class="zag" id="tar">Тарифы</div>
+        <div class="pod_zag">Прозрачные условия без скрытых комиссий</div>
+
+        <div class="cards">
+            <img class="tarif" src="images/main/tarif/rectangle.png" alt="">
+            <!-- Переводы и платежи -->
+            <div class="card_tarif">
+                <div class="name_tarif">Переводы и платежи</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Переводы между своими счетами</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Переводы по номеру телефона</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Переводы в другие банки</div>
+                    <div class="price_tarif">0-1%</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Платежи за услуги</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+            </div>
+
+            <!-- Снятие наличных -->
+            <div class="card_tarif">
+                <div class="name_tarif">Снятие наличных</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">В банкоматах Вектор банка</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">В банкоматах других банков</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">В кассах других банков</div>
+                    <div class="price_tarif">1% (мин. 200₽)</div>
+                </div>
+            </div>
+
+            <!-- Обслуживание карт -->
+            <div class="card_tarif">
+                <div class="name_tarif">Обслуживание карт</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Выпуск дебетовой карты</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Перевыпуск карты</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">SMS-уведомления</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Годовое обслуживание</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Вторая часть карточек тарифа -->
+        <div class="cards">
+            <!-- Кредиты -->
+            <div class="card_tarif">
+                <div class="name_tarif">Кредиты</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Рассмотрение заявки</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Досрочное погашение</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Изменение графика платежей</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Выдача справок</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+            </div>
+
+            <!-- Счета и вклады -->
+            <div class="card_tarif">
+                <div class="name_tarif">Счета и вклады</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Открытие счёта</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Ведение счёта</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Открытие вклада</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Досрочное закрытие вклада</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+            </div>
+
+            <!-- Дополнительные услуги -->
+            <div class="card_tarif">
+                <div class="name_tarif">Дополнительные услуги</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Онлайн-банк и приложение</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Техподдержка 24/7</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Push-уведомления</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Выписки по счетам</div>
+                    <div class="price_tarif">Бесплатно</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="war">
+            <div class="war_info">
+                <img src="images/main/tarif/war.png" alt="">
+                Важная информация
+            </div>
+            <div class="spis_tar">• Тарифы действительны для физических лиц - резидентов РФ</div>
+            <div class="spis_tar">• Условия могут меняться, актуальные тарифы всегда доступны в приложении</div>
+            <div class="spis_tar">• Для юридических лиц действуют отдельные тарифные планы</div>
+            <div class="spis_tar">• При снятии наличных в банкоматах других банков комиссия не взимается при любой сумме
+            </div>
+        </div>
+
+        <img class="war_circ" src="images/main/tarif/circle.png" alt="">
+    </main>
+
+    <!-- Дебетовые карты -->
+    <div class="deb_card" id="card">
+        <div class="zag">Дебетовые карты</div>
+        <div class="pod_zag">Выберите карту под свой образ жизни</div>
+
+        <div class="cards">
+
+            <!-- Platinum -->
+            <div class="card_card">
+                <img class="card_img" src="images/main/card/1.png" alt="">
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Кэшбэк до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">На остаток до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Обслуживание</div>
+                        <div class="proc">0₽</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Кэшбэк до 10% в категориях</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 10% на остаток</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Бесплатное обслуживание</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Приоритетная поддержка 24/7</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Cashback в ресторанах</div>
+                </div>
+
+                <button class="card" onclick="location.href='auth.html'">Заказать карту</button>
+            </div>
+
+            <!-- Yellow -->
+            <div class="card_card active">
+                <img class="popular" src="images/main/card/popular.png" alt="">
+                <img class="card_img" src="images/main/card/2.png" alt="">
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Кэшбэк до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">На остаток до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Обслуживание</div>
+                        <div class="proc">0₽</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Кэшбэк до 10% в категориях</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 10% на остаток</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Бесплатное обслуживание</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Приоритетная поддержка 24/7</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Cashback в ресторанах</div>
+                </div>
+
+                <button class="card" onclick="location.href='auth.html'">Заказать карту</button>
+            </div>
+
+            <!-- Standard -->
+            <div class="card_card">
+                <img class="card_img" src="images/main/card/3.png" alt="">
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Кэшбэк до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">На остаток до</div>
+                        <div class="proc">10%</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Обслуживание</div>
+                        <div class="proc">0₽</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Кэшбэк до 10% в категориях</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">До 10% на остаток</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Бесплатное обслуживание</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Приоритетная поддержка 24/7</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Cashback в ресторанах</div>
+                </div>
+
+                <button class="card" onclick="location.href='auth.html'">Заказать карту</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Кредиты -->
+        <div class="zag margin" id="kred">Кредиты</div>
+        <div class="pod_zag">Выгодные условия и быстрое решение</div>
+
+        <!-- Наличными -->
+        <div class="cards">
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/credit/1.png" alt=""></div>
+                <div class="name_ysl">Наличными</div>
+                <div class="opis_ysl">Деньги на любые цели без справок и поручителей</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Ставка</div>
+                    <div class="price_tarif">от 4.9%</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Сумма</div>
+                    <div class="price_tarif">До 5 млн ₽</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Срок</div>
+                    <div class="price_tarif">До 7 лет</div>
+                </div>
+
+                <button class="ysl" onclick="location.href='auth.html'">Подробнее</button>
+            </div>
+
+            <!-- Рефинансирование -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/credit/1.png" alt=""></div>
+                <div class="name_ysl">Рефинансирование</div>
+                <div class="opis_ysl">Объедините кредиты и снизьте ежемесячный платёж</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Ставка</div>
+                    <div class="price_tarif">от 3.9%</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Сумма</div>
+                    <div class="price_tarif">До 3 млн ₽</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Срок</div>
+                    <div class="price_tarif">До 5 лет</div>
+                </div>
+
+                <button class="ysl" onclick="location.href='auth.html'">Подробнее</button>
+            </div>
+
+            <!-- Автокредит -->
+            <div class="card_ysl">
+                <div class="icon_ysl"><img src="images/main/credit/1.png" alt=""></div>
+                <div class="name_ysl">Автокредит</div>
+                <div class="opis_ysl">Специальные условия на покупку нового или подержанного авто</div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Ставка</div>
+                    <div class="price_tarif">от 5.9%</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Сумма</div>
+                    <div class="price_tarif">До 7 млн ₽</div>
+                </div>
+
+                <div class="opis_tarif">
+                    <div class="kakoi">Срок</div>
+                    <div class="price_tarif">До 7 лет</div>
+                </div>
+
+                <button class="ysl" onclick="location.href='auth.html'">Подробнее</button>
+            </div>
+
+            <img class="cred_circ" src="images/main/credit/left.png" alt="">
+            <img class="cred_circ_r" src="images/main/credit/right.png" alt="">
+        </div>
+
+        <!-- Кредитный калькулятор -->
+        <div class="calc_obl">
+            <div class="calculator">
+                <div class="credit_name"> Кредитный калькулятор</div>
+                <div class="credit_opis">Рассчитайте ежемесячный платеж</div>
+
+                <!-- сумма кредита -->
+                <div class="slider-container">
+                    <div class="line">
+                        <label for="credit-amount">Сумма кредита</label>
+                        <span id="credit-amount-value">500 000 ₽</span>
+                    </div>
+                    <input type="range" id="credit-amount" min="50000" max="5000000" step="50000" value="500000">
+                    <div class="line">
+                        <div class="ot">50 000₽</div>
+                        <div class="do">5 000 000₽</div>
+                    </div>
+                </div>
+
+                <!-- Срок кредита -->
+                <div class="slider-container">
+                    <div class="line">
+                        <label for="loan-term">Срок кредита</label>
+                        <span id="loan-term-value">24 мес</span>
+                    </div>
+                    <input type="range" id="loan-term" min="6" max="84" step="1" value="24">
+                    <div class="line">
+                        <div class="ot">6 месяцев</div>
+                        <div class="do">84 месяца</div>
+                    </div>
+                </div>
+
+                <!-- Ежемесячный платеж -->
+                <div class="result">
+                    <div class="payment">
+                        <div class="plat">
+                            <div class="plat_eg"> Ежемесячный платеж</div>
+                            <div class="stavka">Ставка 4.9% годовых</div>
+                        </div>
+                        <span class="itog" id="monthly-payment">21 913 ₽</span>
+                    </div>
+                </div>
+
+                <!-- Оформить заявку -->
+                <button id="apply-button" class="calc" onclick="location.href='auth.html'">Оформить заявку</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Вклады -->
+    <div class="deb_card">
+        <div class="zag">Вклады</div>
+        <div class="pod_zag" id="vklad">Сохраняйте и приумножайте свои средства</div>
+
+        <div class="block_xar">
+            <div class="xar">
+                <img src="images/main/vklad/1.png" alt="">
+                <div class="name_prot">Защита вкладов</div>
+                <div class="opis_prot">Страхование АСВ до 1,4 млн рублей</div>
+            </div>
+
+            <div class="xar">
+                <img src="images/main/vklad/2.png" alt="">
+                <div class="name_prot">Быстрое открытие</div>
+                <div class="opis_prot">Онлайн за 5 минут без визита в банк</div>
+            </div>
+
+            <div class="xar">
+                <img src="images/main/vklad/3.png" alt="">
+                <div class="name_prot">Высокие ставки</div>
+                <div class="opis_prot">Одни из лучших на рынке процентов</div>
+            </div>
+        </div>
+
+        <!-- Карточки вкладов -->
+        <div class="cards">
+
+            <!-- Максимальный доход -->
+            <div class="card_card">
+                <div class="name_vklad">Максимальный доход</div>
+                <div class="stavka_vklad">Ставка до <div class="yel">20%</div>
+                </div>
+
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Минимум</div>
+                        <div class="proc">50 000₽</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Срок</div>
+                        <div class="proc">От 3 месяцев</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Ставка до 18% годовых</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Выплата процентов каждый месяц
+                    </div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Фиксированная ставка</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Досрочное закрытие</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Страхование АСВ до 1,4 млн ₽</div>
+                </div>
+
+                <button class="card">Открыть вклад</button>
+            </div>
+
+            <!-- Накопительный вклад -->
+            <div class="card_card active">
+                <div class="name_vklad">Накопительный <br>вклад</div>
+                <div class="stavka_vklad">Ставка до <div class="yel">18%</div>
+                </div>
+
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Минимум</div>
+                        <div class="proc">1 000₽</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Срок</div>
+                        <div class="proc">Бессрочный</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Ставка до 20% годовых</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Пополнение в любое время</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Капитализация процентов</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Частичное снятие без потери
+                        процентов</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Страхование АСВ до 1,4 млн ₽</div>
+                </div>
+
+                <button class="card">Открыть вклад</button>
+            </div>
+
+            <!-- Пенсионный вклад -->
+            <div class="card_card">
+                <div class="name_vklad">Пенсионный <br>вклад</div>
+                <div class="stavka_vklad">Ставка до <div class="yel">21%</div>
+                </div>
+
+                <div class="opis">
+                    <div class="in_opis">
+                        <div class="name_opis">Минимум</div>
+                        <div class="proc">1 000₽</div>
+                    </div>
+                    <div class="in_opis">
+                        <div class="name_opis">Срок</div>
+                        <div class="proc">Бессрочный</div>
+                    </div>
+                </div>
+
+                <div class="list_ysl">
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Ставка до 21% годовых</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Для пенсионеров повышенная ставка
+                    </div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Пополнение и снятие</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Льготные условия</div>
+                    <div class="check"><img src="images/main/yslydi/Check.png" alt="">Страхование АСВ до 1,4 млн ₽</div>
+                </div>
+
+                <button class="card">Открыть вклад</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Наша миссия -->
+    <div class="about_us">
+        <div class="mission" id="about">Наша миссия</div>
+        <div class="opis_miss">Мы стремимся сделать финансовые услуги простыми, доступными и понятными для каждого
+            человека. Используя современные технологии, мы создаём продукты, которые помогают людям управлять своими
+            деньгами эффективно и без лишних сложностей.</div>
+
+        <div class="list_ysl">
+            <div class="check us"><img src="images/main/us/check.png" alt="">Клиентоориентированность</div>
+            <div class="check us"><img src="images/main/us/check.png" alt="">Инновации</div>
+            <div class="check us"><img src="images/main/us/check.png" alt="">Простота</div>
+            <div class="check us"><img src="images/main/us/check.png" alt="">Надёжность</div>
+        </div>
+        <div class="lent_us">
+            <div class="us_card">
+                <div class="num">2006</div>
+                <div class="opis_num">год основания</div>
+            </div>
+
+            <div class="us_card">
+                <div class="num">15 млн+</div>
+                <div class="opis_num">клиентов</div>
+            </div>
+
+            <div class="us_card">
+                <div class="num">300+</div>
+                <div class="opis_num">офисов по России</div>
+            </div>
+
+            <div class="us_card">
+                <div class="num">Топ-10</div>
+                <div class="opis_num">Среди банков РФ</div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Поддержка -->
+        <div class="zag margin" id="pod">Поддержка</div>
+        <div class="pod_zag">Мы всегда на связи, чтобы помочь вам</div>
+
+        <!-- Поддержка карточки -->
+        <div class="cards">
+
+            <!-- Онлайн-чат -->
+            <div class="card_ysl pod">
+                <div class="icon_ysl"><img src="images/main/yslydi/1.png" alt=""></div>
+                <div class="name_ysl">Онлайн-чат</div>
+                <div class="opis_ysl">Ответим на вопросы в течение минуты</div>
+                <div class="time">24/7</div>
+                <button class="ysl">Написать в чат</button>
+            </div>
+
+            <!-- Телефон -->
+            <div class="card_ysl pod">
+                <div class="icon_ysl"><img src="images/main/yslydi/2.png" alt=""></div>
+                <div class="name_ysl">Телефон</div>
+                <div class="opis_ysl">8 800 555-00-00 (звонок бесплатный)</div>
+                <div class="time">24/7</div>
+                <button class="ysl">Позвонить</button>
+            </div>
+
+            <!-- Email -->
+            <div class="card_ysl pod">
+                <div class="icon_ysl"><img src="images/main/yslydi/3.png" alt=""></div>
+                <div class="name_ysl">Email</div>
+                <div class="opis_ysl">vectorbank@gmail.com</div><br>
+                <p> </p>
+                <div class="time">Отвечаем в течение 24 часов</div>
+                <button class="ysl">Написать письмо</button>
+            </div>
+
+            <!-- Офисы -->
+            <div class="card_ysl pod">
+                <div class="icon_ysl"><img src="images/main/yslydi/4.png" alt=""></div>
+                <div class="name_ysl">Офисы</div>
+                <div class="opis_ysl">Более 500 офисов по всей России</div>
+                <div class="time">Пн-Пт 9:00-18:00</div>
+                <button class="ysl">Найти ближайший</button>
+            </div>
+        </div>
+
+        <!-- Частые вопросы -->
+        <div class="zag" id="faq">Частые вопросы</div>
+        <img class="vopr" src="images/main/supp/sircle.png" alt="">
+
+        <div class="faq">
+            <div class="faq_item active">
+                <div class="faq-question">Как открыть счёт онлайн?</div>
+                <div class="faq-answer">
+                    <p>Скачайте наше приложение, пройдите простую регистрацию с паспортом и откройте счёт за 5 минут.
+                        Вам не нужно идти в банк или заполнять бумажные документы.</p>
+                </div>
+            </div>
+
+            <div class="faq_item">
+                <div class="faq-question">Сколько стоит обслуживание карты?</div>
+                <div class="faq-answer">
+                    <p>Все наши дебетовые карты обслуживаются бесплатно. Никаких скрытых комиссий или платежей за выпуск
+                        карты.</p>
+                </div>
+            </div>
+
+            <div class="faq_item">
+                <div class="faq-question">Как получить кэшбэк?</div>
+                <div class="faq-answer">
+                    <p>Кэшбэк начисляется автоматически за каждую покупку по карте. Выберите категории с повышенным
+                        кэшбэком в приложении и получайте до 30% от суммы покупок.</p>
+                </div>
+            </div>
+
+            <div class="faq_item">
+                <div class="faq-question">Как долго рассматривается заявка на кредит?</div>
+                <div class="faq-answer">
+                    <p>Решение по кредиту принимается за 2 минуты онлайн. После одобрения деньги поступают на карту в
+                        течение нескольких минут.</p>
+                </div>
+            </div>
+
+            <div class="faq_item">
+                <div class="faq-question">Защищены ли мои вклады?</div>
+                <div class="faq-answer">
+                    <p>Да, все вклады застрахованы в системе страхования вкладов (АСВ) на сумму до 1,4 млн рублей на
+                        каждого вкладчика.</p>
+                </div>
+            </div>
+
+            <div class="faq_item">
+                <div class="faq-question">Можно ли снимать наличные бесплатно?</div>
+                <div class="faq-answer">
+                    <p>Да, вы можете бесплатно снимать наличные в любых банкоматах России. Без комиссии и ограничений по
+                        сумме.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer id="kont">
+        <div class="group_foo">
+            <div class="one_foo">
+                <div class="logo_foo"><img src="images/footer/logo.png" alt=""></div>
+                <div class="opis_foo">Современный банк для современной жизни. <br>
+                    Управляй финансами удобно и выгодно.
+                </div>
+                <div class="icons">
+                    <a href=""><img src="images/footer/1.png" alt=""></a>
+                    <a href=""><img src="images/footer/2.png" alt=""></a>
+                    <a href=""><img src="images/footer/3.png" alt=""></a>
+                    <a href=""><img src="images/footer/4.png" alt=""></a>
+                </div>
+            </div>
+            <div class="two_foo">
+                <div class="list_foo">
+                    <a class="yel_hov" href="#card">Дебетовые карты</a>
+                    <a class="yel_hov" href="#kred">Кредиты</a>
+                    <a href="#vklad">Вклады</a>
+                    <a href="auth.html">Инвестиции</a>
+                    <a href="auth.html">Страхование</a>
+                    <a href="auth.html">Ипотека</a>
+                </div>
+
+                <div class="list_foo">
+                    <a href="#about">О банке</a>
+                    <a href="#about">Пресс-центр</a>
+                    <a href="#">Карьера</a>
+                    <a href="#">Партнёрам</a>
+                    <a href="#">Документы</a>
+                </div>
+
+                <div class="list_foo">
+                    <a href="#pod">Поддержка</a>
+                    <a href="#pod">Контакты</a>
+                    <a href="#about">Офисы</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#tar">Тарифы</a>
+                </div>
+            </div>
+        </div>
+        <div class="mini_foo">
+            <div class="row_info">
+                <div class="pao">ПАО «Вектор банк». Генеральная лицензия Банка России №2453</div>
+                <div class="sogl">
+                    <div class="cogl"><a href="">Пользовательское соглашение</a></div>
+                    <div class="polit"><a href="">Политика конфиденциальности</a></div>
+                </div>
+            </div>
+            <div class="coop">© 2025 Вектор банк. Все права защищены</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

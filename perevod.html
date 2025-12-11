@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Мой переводы</title>
+    <link rel="icon" href="images/header/icon.png">
+
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="images/prof/logo.png" alt="">
+        </div>
+
+        <div class="user-info">
+            <div class="icon_men"><img src="images/prof/icon_logo.png" alt=""></div>
+            <div class="text_user_info">
+                <h2>Кузнецова Арина</h2>
+                <p>Премьеры клиент</p>
+            </div>
+        </div>
+
+        <div class="menu_user">
+            <a href="prof.html"><div class="menu-item"><img src="images/prof/1.png" alt="">Главная</div></a>
+            <a href="cards.html"><div class="menu-item"><img src="images/prof/2.png" alt="">Карты</div></a>
+            <a href="#"><div class="menu-item select"><img src="images/prof/3.png" alt="">Переводы</div></a>
+            <a href="settings.html"><div class="menu-item"><img src="images/prof/4.png" alt="">Настройки</div></a>
+        </div>
+        <hr style="color: #D0D0D0; margin-top: 150px; margin-bottom: 50px;">
+        <a href="index.html"><div class="menu-item btn"><img src="images/prof/Logout.png" alt="">Выйти</div></a>
+    </div>
+
+    <div class="cont_user">
+        <div class="zag_btn">
+            <div class="zag_zag_o">
+                <div class="zag_user">Переводы и платежи</div>
+                <div class="opid_zag_user">Ваши переводы и платежи</div>
+            </div>
+            <button class="perevod">+  Новый перевод</button>
+        </div>
+
+        <!-- Переводы и виды переводов -->
+        <div class="cards_user">
+            
+            <!-- Перевод -->
+            <div class="card_card_user">
+                 <div class="c_c_name">Быстрый перевод</div>
+                <div class="c_c_why">Переведите деньги на карту или по номеру телефона</div>
+                <div class="forms">
+                    <form action="">
+                        <label for="">Номер карты или телефона</label>
+                        <input type="tel" placeholder="+7 (999) 999 - 99 - 99"><br>
+
+                        <label for="">Сумма</label>
+                        <input type="text" placeholder="0 ₽"><br>
+
+                        <label for="">Имя получателя</label>
+                        <input type="text" placeholder="Филатова Ю.Д."><br>
+
+                        <label for="">Комментарий (необязательно)</label>
+                        <input type="text" placeholder="На подарок"><br>
+                        <button class="more">Показать еще</button>    
+                    </form>
+                </div>
+                
+            </div>
+
+
+            <div class="cards_cards_user">
+                <!-- Перевод по номеру тел -->
+                <a href="">
+                    <div class="card_per">
+                        <div class="cont"><img src="images/perevod/1.png" alt=""></div>
+                        <div class="txt_perevod">Перевод по номеру</div>
+                    </div> 
+                </a>
+                <!-- Оплата услуг -->
+                 <a href="">
+                    <div class="card_per">
+                        <div class="cont"><img src="images/perevod/2.png" alt=""></div>
+                        <div class="txt_perevod">Оплата услуг</div>
+                    </div> 
+                </a>
+                <!-- Платежи по счетам -->
+                 <a href="">
+                    <div class="card_per">
+                        <div class="cont"><img src="images/perevod/3.png" alt=""></div>
+                        <div class="txt_perevod">Платежи по счетам</div>
+                    </div> 
+                </a>
+            </div>
+
+        </div>
+        
+    </div>
+
+</body>
+
+</html>
